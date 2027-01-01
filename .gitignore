@@ -13,6 +13,12 @@ Assets/Editor/*
 !Assets/Editor/Resources.meta
 !Assets/Editor/Resources/
 
+!Assets/Custom Assets.meta
+!Assets/Custom Assets
+Assets/Custom Assets/*
+!Assets/Custom Assets/Textures.meta
+!Assets/Custom Assets/Textures
+
 Manual/Template Manual.html
 Manual/css/
 Manual/font/

@@ -13,6 +13,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Title: Bomb Of The Month
   Sections:
+  - Title: BOTM 2027
+    MissionIDs:
+    - BOTM_2701
   - Title: BOTM 2022
     MissionIDs:
     - BOTM_2201
